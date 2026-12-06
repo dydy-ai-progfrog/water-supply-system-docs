@@ -32,6 +32,15 @@ water-supply-system-docs/
     └── interface-description.adoc
 ----
 
+=== Назначение каталогов и файлов
+
+* `README.adoc` — основное описание комплекта документации.
+* `docs/requirements.adoc` — функциональные и нефункциональные требования.
+* `docs/specification.adoc` — спецификация поведения системы.
+* `docs/model/` — диаграммы бизнес-процессов, компонентов и данных.
+* `docs/model/README.adoc` — пояснение к представленным моделям.
+* `interfaces/interface-description.adoc` — описание взаимодействия компонентов.
+
 ==  Состав комплекта
 
 * link:docs/requirements.adoc[Требования к системе].
