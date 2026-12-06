@@ -53,7 +53,8 @@ water-supply-system-docs/
 * link:docs/specification.adoc[Спецификация требований].
 * link:docs/model/README.adoc[Модели системы].
 * link:interfaces/interface-description.adoc[Описание интерфейсов].
-* link:docs/validation-report.adoc[Отчёт о проверке комплекта документации]
+* link:docs/validation-report.adoc[Отчёт о проверке комплекта документации].
+
 ==  Порядок чтения
 
 . Ознакомиться с назначением системы и функциональными, нефункциональными и бизнес-требованиями.
